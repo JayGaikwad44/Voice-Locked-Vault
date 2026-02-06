@@ -1,0 +1,230 @@
+2025-11-01 23:30:12,071 - INFO - ============================================================
+2025-11-01 23:30:12,071 - INFO - Voice-Locked Vault Application Starting...
+2025-11-01 23:30:12,071 - INFO - ============================================================
+2025-11-01 23:30:13,552 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\Jay Gaikwad\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-01 23:30:13,553 - INFO - Using writeable comtypes cache directory: 'C:\Users\Jay Gaikwad\AppData\Local\Programs\Python\Python312\Lib\site-packages\comtypes\gen'
+2025-11-01 23:30:13,749 - INFO - Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: Typelib different than module
+2025-11-01 23:30:13,755 - INFO - # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2025-11-01 23:30:13,885 - INFO - # Generating comtypes.gen.SpeechLib
+2025-11-01 23:30:14,585 - INFO - Vault folder ready: secure_vault
+2025-11-01 23:30:48,258 - INFO - === Starting file lock operation for: mini_report_changes.pdf ===
+2025-11-01 23:30:48,259 - INFO - Step 1: Reading and encrypting file...
+2025-11-01 23:30:48,711 - INFO - Step 2: Writing encrypted data to temporary file...
+2025-11-01 23:30:48,718 - INFO - Step 3: Moving original file to vault...
+2025-11-01 23:30:48,719 - INFO - Moving file to vault:
+2025-11-01 23:30:48,719 - INFO -   Source: C:\Users\Jay Gaikwad\Downloads\mini_report_changes.pdf
+2025-11-01 23:30:48,719 - INFO -   Destination: secure_vault\vault_2_20251101233048_mini_report_changes.pdf.enc
+2025-11-01 23:30:48,721 - INFO - Metadata saved successfully
+2025-11-01 23:30:48,722 - INFO - Stored metadata for vault_2_20251101233048_mini_report_changes.pdf.enc
+2025-11-01 23:30:48,766 - INFO - === File lock operation completed successfully ===
+2025-11-01 23:31:10,936 - INFO - === Starting file unlock operation for file_id: 4 ===
+2025-11-01 23:31:10,938 - INFO - File to unlock: mini_report_changes.pdf
+2025-11-01 23:31:10,940 - INFO - Encrypted filename: vault_2_20251101233048_mini_report_changes.pdf.enc
+2025-11-01 23:31:10,941 - INFO - Step 1: Reading encrypted file from vault...
+2025-11-01 23:31:11,008 - INFO - Step 2: Decrypting file...
+2025-11-01 23:31:11,040 - INFO - Original directory exists: C:\Users\Jay Gaikwad\Downloads
+2025-11-01 23:31:11,040 - INFO - Step 3: Writing decrypted file to: C:\Users\Jay Gaikwad\Downloads\mini_report_changes.pdf
+2025-11-01 23:31:23,197 - INFO - Step 4: Removing file from vault...
+2025-11-01 23:31:23,198 - INFO - Securely deleting from vault: secure_vault\vault_2_20251101233048_mini_report_changes.pdf.enc
+2025-11-01 23:31:23,211 - INFO - Metadata saved successfully
+2025-11-01 23:31:23,213 - INFO - Removed metadata for vault_2_20251101233048_mini_report_changes.pdf.enc
+2025-11-01 23:31:26,184 - INFO - === File unlock operation completed successfully ===
+2025-11-01 23:32:58,479 - INFO - Application closed normally
+2025-11-01 23:43:07,796 - INFO - ============================================================
+2025-11-01 23:43:07,798 - INFO - Voice-Locked Vault Application Starting...
+2025-11-01 23:43:07,798 - INFO - ============================================================
+2025-11-01 23:43:08,429 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\Jay Gaikwad\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-01 23:43:08,430 - INFO - Using writeable comtypes cache directory: 'C:\Users\Jay Gaikwad\AppData\Local\Programs\Python\Python312\Lib\site-packages\comtypes\gen'
+2025-11-01 23:43:08,669 - INFO - Vault folder ready: secure_vault
+2025-11-01 23:43:59,367 - INFO - === Starting file unlock operation for file_id: 2 ===
+2025-11-01 23:43:59,368 - INFO - File to unlock: spiderman-selfie-with-piece-sign-g7jl0sho47aa9fyb.jpg
+2025-11-01 23:43:59,369 - INFO - Encrypted filename: vault_2_20251029134650_spiderman-selfie-with-piece-sign-g7jl0sho47aa9fyb.jpg.enc
+2025-11-01 23:43:59,381 - INFO - Step 1: Reading encrypted file from vault...
+2025-11-01 23:43:59,435 - INFO - Step 2: Decrypting file...
+2025-11-01 23:43:59,557 - INFO - Step 3: Prompting user for restore location...
+2025-11-01 23:44:04,611 - INFO - User cancelled file restoration - file remains in vault
+2025-11-01 23:44:15,170 - INFO - === Starting file lock operation for: mini_report_changes.pdf ===
+2025-11-01 23:44:15,171 - INFO - Step 1: Reading and encrypting file...
+2025-11-01 23:44:15,240 - INFO - Step 2: Writing encrypted data to temporary file...
+2025-11-01 23:44:15,254 - INFO - Step 3: Moving original file to vault...
+2025-11-01 23:44:15,256 - INFO - Moving file to vault:
+2025-11-01 23:44:15,257 - INFO -   Source: C:\Users\Jay Gaikwad\Downloads\mini_report_changes.pdf
+2025-11-01 23:44:15,257 - INFO -   Destination: secure_vault\vault_2_20251101234415_mini_report_changes.pdf.enc
+2025-11-01 23:44:15,258 - INFO - Metadata saved successfully
+2025-11-01 23:44:15,259 - INFO - Stored metadata for vault_2_20251101234415_mini_report_changes.pdf.enc
+2025-11-01 23:44:15,319 - INFO - === File lock operation completed successfully ===
+2025-11-01 23:44:18,116 - INFO - Vault music muted
+2025-11-01 23:44:37,833 - INFO - Application closed normally
+2025-11-03 12:41:39,751 - INFO - ============================================================
+2025-11-03 12:41:39,751 - INFO - Voice-Locked Vault Application Starting...
+2025-11-03 12:41:39,751 - INFO - ============================================================
+2025-11-03 12:41:40,768 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\Jay Gaikwad\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-03 12:41:40,768 - INFO - Using writeable comtypes cache directory: 'C:\Users\Jay Gaikwad\AppData\Local\Programs\Python\Python312\Lib\site-packages\comtypes\gen'
+2025-11-03 12:41:41,190 - INFO - Vault folder ready: secure_vault
+2025-11-03 12:46:07,701 - INFO - Application closed normally
+2025-11-03 12:46:19,411 - INFO - ============================================================
+2025-11-03 12:46:19,411 - INFO - Voice-Locked Vault Application Starting...
+2025-11-03 12:46:19,411 - INFO - ============================================================
+2025-11-03 12:46:19,907 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\Jay Gaikwad\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-03 12:46:19,908 - INFO - Using writeable comtypes cache directory: 'C:\Users\Jay Gaikwad\AppData\Local\Programs\Python\Python312\Lib\site-packages\comtypes\gen'
+2025-11-03 12:46:20,121 - INFO - Vault folder ready: secure_vault
+2025-11-03 12:47:11,239 - INFO - Application closed normally
+2025-11-03 12:54:59,994 - INFO - ============================================================
+2025-11-03 12:54:59,994 - INFO - Voice-Locked Vault Application Starting...
+2025-11-03 12:54:59,994 - INFO - ============================================================
+2025-11-03 12:55:00,851 - INFO - Imported existing <module 'comtypes.gen' from 'c:\\Users\\Jay Gaikwad\\Desktop\\Voice Locked Valut\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-03 12:55:00,851 - INFO - Using writeable comtypes cache directory: 'c:\Users\Jay Gaikwad\Desktop\Voice Locked Valut\.venv\Lib\site-packages\comtypes\gen'
+2025-11-03 12:55:00,963 - INFO - Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: Typelib different than module
+2025-11-03 12:55:00,987 - INFO - # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2025-11-03 12:55:01,112 - INFO - # Generating comtypes.gen.SpeechLib
+2025-11-03 12:55:01,796 - INFO - Vault folder ready: secure_vault
+2025-11-03 12:57:36,761 - INFO - User cancelled file locking: Mathu.Vadalara-2.2024.UNCUT.480p.DS4K.WEB-DL.Hindi-Telugu.ESub.x264-HDHub4u.Ms.mkv
+2025-11-03 12:57:46,268 - INFO - === Starting file lock operation for: spiderman-selfie-with-piece-sign-g7jl0sho47aa9fyb.jpg ===
+2025-11-03 12:57:46,269 - INFO - Step 1: Reading and encrypting file...
+2025-11-03 12:57:46,527 - INFO - Step 2: Writing encrypted data to temporary file...
+2025-11-03 12:57:46,530 - INFO - Step 3: Moving original file to vault...
+2025-11-03 12:57:46,531 - INFO - Moving file to vault:
+2025-11-03 12:57:46,531 - INFO -   Source: C:\Users\Jay Gaikwad\Downloads\spiderman-selfie-with-piece-sign-g7jl0sho47aa9fyb.jpg
+2025-11-03 12:57:46,531 - INFO -   Destination: secure_vault\vault_1_20251103125746_spiderman-selfie-with-piece-sign-g7jl0sho47aa9fyb.jpg.enc
+2025-11-03 12:57:46,533 - INFO - Metadata saved successfully
+2025-11-03 12:57:46,533 - INFO - Stored metadata for vault_1_20251103125746_spiderman-selfie-with-piece-sign-g7jl0sho47aa9fyb.jpg.enc
+2025-11-03 12:57:46,566 - INFO - === File lock operation completed successfully ===
+2025-11-03 12:58:13,505 - INFO - === Starting file unlock operation for file_id: 1 ===
+2025-11-03 12:58:13,506 - INFO - File to unlock: spiderman-selfie-with-piece-sign-g7jl0sho47aa9fyb.jpg
+2025-11-03 12:58:13,507 - INFO - Encrypted filename: vault_1_20251103125746_spiderman-selfie-with-piece-sign-g7jl0sho47aa9fyb.jpg.enc
+2025-11-03 12:58:13,507 - INFO - Step 1: Reading encrypted file from vault...
+2025-11-03 12:58:13,539 - INFO - Step 2: Decrypting file...
+2025-11-03 12:58:13,551 - INFO - Step 3: Prompting user for restore location...
+2025-11-03 12:58:15,798 - INFO - User cancelled file restoration - file remains in vault
+2025-11-03 12:59:39,530 - INFO - Application closed normally
+2025-11-08 16:32:32,526 - INFO - ============================================================
+2025-11-08 16:32:32,535 - INFO - Voice-Locked Vault Application Starting...
+2025-11-08 16:32:32,535 - INFO - ============================================================
+2025-11-08 16:32:33,363 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\Jay Gaikwad\\Desktop\\Voice Locked Valut\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-08 16:32:33,364 - INFO - Using writeable comtypes cache directory: 'C:\Users\Jay Gaikwad\Desktop\Voice Locked Valut\.venv\Lib\site-packages\comtypes\gen'
+2025-11-08 16:32:33,653 - INFO - Vault folder ready: secure_vault
+2025-11-08 16:34:47,653 - INFO - === Starting file lock operation for: ba927ff34cd961ce2c184d47e8ead9f6-removebg-preview.png ===
+2025-11-08 16:34:47,654 - INFO - Step 1: Reading and encrypting file...
+2025-11-08 16:34:47,844 - INFO - Step 2: Writing encrypted data to temporary file...
+2025-11-08 16:34:47,848 - INFO - Step 3: Moving original file to vault...
+2025-11-08 16:34:47,848 - INFO - Moving file to vault:
+2025-11-08 16:34:47,849 - INFO -   Source: C:\Users\Jay Gaikwad\Downloads\ba927ff34cd961ce2c184d47e8ead9f6-removebg-preview.png
+2025-11-08 16:34:47,849 - INFO -   Destination: secure_vault\vault_2_20251108163447_ba927ff34cd961ce2c184d47e8ead9f6-removebg-preview.png.enc
+2025-11-08 16:34:47,850 - INFO - Metadata saved successfully
+2025-11-08 16:34:47,850 - INFO - Stored metadata for vault_2_20251108163447_ba927ff34cd961ce2c184d47e8ead9f6-removebg-preview.png.enc
+2025-11-08 16:34:47,874 - INFO - === File lock operation completed successfully ===
+2025-11-08 16:35:17,071 - INFO - === Starting file unlock operation for file_id: 2 ===
+2025-11-08 16:35:17,071 - INFO - File to unlock: ba927ff34cd961ce2c184d47e8ead9f6-removebg-preview.png
+2025-11-08 16:35:17,072 - INFO - Encrypted filename: vault_2_20251108163447_ba927ff34cd961ce2c184d47e8ead9f6-removebg-preview.png.enc
+2025-11-08 16:35:17,072 - INFO - Step 1: Reading encrypted file from vault...
+2025-11-08 16:35:17,100 - INFO - Step 2: Decrypting file...
+2025-11-08 16:35:17,105 - INFO - Step 3: Prompting user for restore location...
+2025-11-08 16:35:19,149 - INFO - User cancelled file restoration - file remains in vault
+2025-11-08 16:35:25,182 - INFO - Application closed normally
+2025-11-14 17:45:27,176 - INFO - ============================================================
+2025-11-14 17:45:27,225 - INFO - Voice-Locked Vault Application Starting...
+2025-11-14 17:45:27,226 - INFO - ============================================================
+2025-11-14 17:45:28,617 - INFO - Imported existing <module 'comtypes.gen' from 'E:\\Project\\Voice Locked Valut (Complete)\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-14 17:45:28,617 - INFO - Using writeable comtypes cache directory: 'E:\Project\Voice Locked Valut (Complete)\.venv\Lib\site-packages\comtypes\gen'
+2025-11-14 17:45:29,178 - INFO - Vault folder ready: secure_vault
+2025-11-14 17:45:53,471 - INFO - Application closed normally
+2025-11-14 17:54:34,837 - INFO - ============================================================
+2025-11-14 17:54:34,861 - INFO - Voice-Locked Vault Application Starting...
+2025-11-14 17:54:34,861 - INFO - ============================================================
+2025-11-14 17:54:35,990 - INFO - Imported existing <module 'comtypes.gen' from 'E:\\Project\\Voice Locked Valut (Complete)\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-14 17:54:35,990 - INFO - Using writeable comtypes cache directory: 'E:\Project\Voice Locked Valut (Complete)\.venv\Lib\site-packages\comtypes\gen'
+2025-11-14 17:54:36,318 - INFO - Vault folder ready: secure_vault
+2025-11-14 17:56:15,044 - INFO - === Starting file lock operation for: Gemini_Generated_Image_bggsh2bggsh2bggs.png ===
+2025-11-14 17:56:15,044 - INFO - Step 1: Reading and encrypting file...
+2025-11-14 17:56:15,933 - INFO - Step 2: Writing encrypted data to temporary file...
+2025-11-14 17:56:15,997 - INFO - Step 3: Moving original file to vault...
+2025-11-14 17:56:15,997 - INFO - Moving file to vault:
+2025-11-14 17:56:15,998 - INFO -   Source: C:\Users\Jay Gaikwad\Downloads\Gemini_Generated_Image_bggsh2bggsh2bggs.png
+2025-11-14 17:56:15,998 - INFO -   Destination: secure_vault\vault_1_20251114175615_Gemini_Generated_Image_bggsh2bggsh2bggs.png.enc
+2025-11-14 17:56:15,998 - INFO - Metadata saved successfully
+2025-11-14 17:56:15,998 - INFO - Stored metadata for vault_1_20251114175615_Gemini_Generated_Image_bggsh2bggsh2bggs.png.enc
+2025-11-14 17:56:16,115 - INFO - === File lock operation completed successfully ===
+2025-11-14 17:56:26,759 - INFO - === Starting file unlock operation for file_id: 1 ===
+2025-11-14 17:56:26,759 - INFO - File to unlock: Gemini_Generated_Image_bggsh2bggsh2bggs.png
+2025-11-14 17:56:26,760 - INFO - Encrypted filename: vault_1_20251114175615_Gemini_Generated_Image_bggsh2bggsh2bggs.png.enc
+2025-11-14 17:56:26,760 - INFO - Step 1: Reading encrypted file from vault...
+2025-11-14 17:56:26,777 - INFO - Step 2: Decrypting file...
+2025-11-14 17:56:26,788 - INFO - Step 3: Prompting user for restore location...
+2025-11-14 17:56:30,206 - INFO - User cancelled file restoration - file remains in vault
+2025-11-14 17:56:39,448 - WARNING - Voice verification failed for file_id: 1
+2025-11-14 18:02:00,098 - INFO - Application closed normally
+2025-11-14 18:04:49,358 - INFO - ============================================================
+2025-11-14 18:04:49,358 - INFO - Voice-Locked Vault Application Starting...
+2025-11-14 18:04:49,358 - INFO - ============================================================
+2025-11-14 18:04:50,442 - INFO - Imported existing <module 'comtypes.gen' from 'E:\\Project\\Voice Locked Valut (Complete)\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-14 18:04:50,442 - INFO - Using writeable comtypes cache directory: 'E:\Project\Voice Locked Valut (Complete)\.venv\Lib\site-packages\comtypes\gen'
+2025-11-14 18:04:50,670 - INFO - Vault folder ready: secure_vault
+2025-11-14 18:06:40,063 - INFO - === Starting file lock operation for: Gemini_Generated_Image_lqg643lqg643lqg6.png ===
+2025-11-14 18:06:40,064 - INFO - Step 1: Reading and encrypting file...
+2025-11-14 18:06:40,333 - INFO - Step 2: Writing encrypted data to temporary file...
+2025-11-14 18:06:40,349 - INFO - Step 3: Moving original file to vault...
+2025-11-14 18:06:40,349 - INFO - Moving file to vault:
+2025-11-14 18:06:40,349 - INFO -   Source: C:\Users\Jay Gaikwad\Downloads\Gemini_Generated_Image_lqg643lqg643lqg6.png
+2025-11-14 18:06:40,349 - INFO -   Destination: secure_vault\vault_1_20251114180640_Gemini_Generated_Image_lqg643lqg643lqg6.png.enc
+2025-11-14 18:06:40,350 - INFO - Metadata saved successfully
+2025-11-14 18:06:40,351 - INFO - Stored metadata for vault_1_20251114180640_Gemini_Generated_Image_lqg643lqg643lqg6.png.enc
+2025-11-14 18:06:40,456 - INFO - === File lock operation completed successfully ===
+2025-11-14 18:06:50,732 - WARNING - Voice verification failed for file_id: 1
+2025-11-14 18:06:58,600 - WARNING - Voice verification failed for file_id: 1
+2025-11-14 18:07:06,856 - INFO - === Starting file unlock operation for file_id: 1 ===
+2025-11-14 18:07:06,856 - INFO - File to unlock: Gemini_Generated_Image_lqg643lqg643lqg6.png
+2025-11-14 18:07:06,856 - INFO - Encrypted filename: vault_1_20251114180640_Gemini_Generated_Image_lqg643lqg643lqg6.png.enc
+2025-11-14 18:07:06,858 - INFO - Step 1: Reading encrypted file from vault...
+2025-11-14 18:07:06,874 - INFO - Step 2: Decrypting file...
+2025-11-14 18:07:06,923 - INFO - Step 3: Prompting user for restore location...
+2025-11-14 18:07:12,894 - INFO - User cancelled file restoration - file remains in vault
+2025-11-14 18:07:40,854 - INFO - Application closed normally
+2025-11-14 18:12:31,948 - INFO - ============================================================
+2025-11-14 18:12:31,948 - INFO - Voice-Locked Vault Application Starting...
+2025-11-14 18:12:31,948 - INFO - ============================================================
+2025-11-14 18:12:32,937 - INFO - Imported existing <module 'comtypes.gen' from 'E:\\Project\\Voice Locked Valut (Complete)\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-14 18:12:32,938 - INFO - Using writeable comtypes cache directory: 'E:\Project\Voice Locked Valut (Complete)\.venv\Lib\site-packages\comtypes\gen'
+2025-11-14 18:12:33,070 - INFO - Vault folder ready: secure_vault
+2025-11-14 18:12:55,187 - INFO - Application closed normally
+2025-11-14 18:12:59,899 - INFO - ============================================================
+2025-11-14 18:12:59,899 - INFO - Voice-Locked Vault Application Starting...
+2025-11-14 18:12:59,899 - INFO - ============================================================
+2025-11-14 18:13:00,266 - INFO - Imported existing <module 'comtypes.gen' from 'E:\\Project\\Voice Locked Valut (Complete)\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-14 18:13:00,268 - INFO - Using writeable comtypes cache directory: 'E:\Project\Voice Locked Valut (Complete)\.venv\Lib\site-packages\comtypes\gen'
+2025-11-14 18:13:00,388 - INFO - Vault folder ready: secure_vault
+2025-11-14 18:14:40,727 - INFO - === Starting file lock operation for: Gemini_Generated_Image_7aqqj47aqqj47aqq.png ===
+2025-11-14 18:14:40,727 - INFO - Step 1: Reading and encrypting file...
+2025-11-14 18:14:40,846 - INFO - Step 2: Writing encrypted data to temporary file...
+2025-11-14 18:14:40,874 - INFO - Step 3: Moving original file to vault...
+2025-11-14 18:14:40,874 - INFO - Moving file to vault:
+2025-11-14 18:14:40,876 - INFO -   Source: C:\Users\Jay Gaikwad\Downloads\Gemini_Generated_Image_7aqqj47aqqj47aqq.png
+2025-11-14 18:14:40,876 - INFO -   Destination: secure_vault\vault_1_20251114181440_Gemini_Generated_Image_7aqqj47aqqj47aqq.png.enc
+2025-11-14 18:14:40,876 - INFO - Metadata saved successfully
+2025-11-14 18:14:40,877 - INFO - Stored metadata for vault_1_20251114181440_Gemini_Generated_Image_7aqqj47aqqj47aqq.png.enc
+2025-11-14 18:14:40,982 - INFO - === File lock operation completed successfully ===
+2025-11-14 18:14:55,371 - WARNING - Voice verification failed for file_id: 1
+2025-11-14 18:15:00,693 - WARNING - Voice verification failed for file_id: 1
+2025-11-14 18:15:07,115 - INFO - === Starting file unlock operation for file_id: 1 ===
+2025-11-14 18:15:07,116 - INFO - File to unlock: Gemini_Generated_Image_7aqqj47aqqj47aqq.png
+2025-11-14 18:15:07,116 - INFO - Encrypted filename: vault_1_20251114181440_Gemini_Generated_Image_7aqqj47aqqj47aqq.png.enc
+2025-11-14 18:15:07,116 - INFO - Step 1: Reading encrypted file from vault...
+2025-11-14 18:15:07,137 - INFO - Step 2: Decrypting file...
+2025-11-14 18:15:07,145 - INFO - Step 3: Prompting user for restore location...
+2025-11-14 18:15:13,957 - INFO - User selected restore location: C:/Users/Jay Gaikwad/Downloads/Gemini_Generated_Image_7aqqj47aqqj47aqq.png
+2025-11-14 18:15:13,957 - INFO - Step 4: Writing decrypted file to: C:/Users/Jay Gaikwad/Downloads/Gemini_Generated_Image_7aqqj47aqqj47aqq.png
+2025-11-14 18:15:13,962 - INFO - Step 5: Removing file from vault...
+2025-11-14 18:15:13,962 - INFO - Securely deleting from vault: secure_vault\vault_1_20251114181440_Gemini_Generated_Image_7aqqj47aqqj47aqq.png.enc
+2025-11-14 18:15:13,965 - INFO - Metadata saved successfully
+2025-11-14 18:15:13,965 - INFO - Removed metadata for vault_1_20251114181440_Gemini_Generated_Image_7aqqj47aqqj47aqq.png.enc
+2025-11-14 18:15:14,062 - INFO - === File unlock operation completed successfully ===
+2025-11-14 18:15:22,478 - INFO - === Starting file lock operation for: Gemini_Generated_Image_7aqqj47aqqj47aqq.png ===
+2025-11-14 18:15:22,478 - INFO - Step 1: Reading and encrypting file...
+2025-11-14 18:15:22,487 - INFO - Step 2: Writing encrypted data to temporary file...
+2025-11-14 18:15:22,491 - INFO - Step 3: Moving original file to vault...
+2025-11-14 18:15:22,492 - INFO - Moving file to vault:
+2025-11-14 18:15:22,492 - INFO -   Source: C:\Users\Jay Gaikwad\Downloads\Gemini_Generated_Image_7aqqj47aqqj47aqq.png
+2025-11-14 18:15:22,492 - INFO -   Destination: secure_vault\vault_1_20251114181522_Gemini_Generated_Image_7aqqj47aqqj47aqq.png.enc
+2025-11-14 18:15:22,493 - INFO - Metadata saved successfully
+2025-11-14 18:15:22,493 - INFO - Stored metadata for vault_1_20251114181522_Gemini_Generated_Image_7aqqj47aqqj47aqq.png.enc
+2025-11-14 18:15:22,606 - INFO - === File lock operation completed successfully ===
+2025-11-14 18:15:48,281 - INFO - Application closed normally

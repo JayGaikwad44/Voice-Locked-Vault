@@ -1,0 +1,11 @@
+pygame
+pyttsx3
+SpeechRecognition
+pyaudio
+bcrypt
+cryptography
+sounddevice
+soundfile
+numpy
+Pillow
+tk
